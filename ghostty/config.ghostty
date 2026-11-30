@@ -1,0 +1,39 @@
+# Ghostty config — only non-default options are set here.
+# All options + defaults: ghostty +show-config --default --docs
+# Docs: https://ghostty.org/docs/config
+# Reload: Cmd+Shift+,
+
+# === Appearance ===
+theme = Chalk
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 14
+# adjust-cell-height = 10%
+
+# === Window ===
+window-padding-x = 12
+window-padding-y = 12
+background-opacity = 0.96
+macos-titlebar-style = tabs
+
+# === Cursor, Scrollback & Clipboard ===
+cursor-style-blink = false
+scrollback-limit-lines = 100000
+copy-on-select = clipboard
+
+# === macOS Integration ===
+macos-option-as-alt = true
+quit-after-last-window-closed = true
+confirm-close-surface = false
+
+# === Quick Terminal ===
+quick-terminal-animation-duration = 0.1
+keybind = global:cmd+backquote=toggle_quick_terminal
+
+# === Keybinds ===
+# Splits/tabs/clear (Cmd+D, Cmd+Shift+D, Cmd+Opt+Arrows, Cmd+T, Cmd+W, Cmd+K)
+# are Ghostty defaults and need no entry here.
+
+# Cmd+Q closes the focused window instead of quitting the app
+keybind = cmd+q=close_window
+# Overrides the default toggle_split_zoom; Cmd+Enter also toggles fullscreen
+keybind = cmd+shift+enter=toggle_fullscreen
